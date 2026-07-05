@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heaven's Cloud Cafe</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#B08968',
+                        secondary: '#F8F1E7',
+                        accent: '#DDBEA9'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: "Baskerville Old Face", Baskerville, serif;
+        }
+
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.35);
+        }
+    </style>
+</head>
+
+<body class="bg-secondary text-gray-800">
+
+    <!-- Navbar -->
+    <nav class="bg-primary text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+
+            <h1 class="text-4xl text-center font-bold tracking-wide">
+                Heaven's Cloud Cafe
+            </h1>
+
+            <ul class="flex justify-center gap-8 mt-4 text-lg">
+                <li>
+                    <a href="#home" class="hover:text-secondary transition">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#menu" class="hover:text-secondary transition">
+                        Menu
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#reviews" class="hover:text-secondary transition">
+                        Reviews
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="hover:text-secondary transition">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="bg-[url('drop.jpg')] bg-cover bg-center h-screen">
+
+        <div class="hero-overlay h-full flex items-center justify-center">
+
+            <div class="text-center text-white px-6">
+
+                <h2 class="text-5xl md:text-7xl font-bold mb-4">
+                    Heaven's Cloud Cafe
+                </h2>
+
+                <p class="text-xl md:text-3xl mb-8">
+                    Fresh Coffee Every Day
+                </p>
+
+                <a href="#menu"
+                    class="bg-primary px-8 py-4 rounded-full text-white text-lg hover:opacity-90 transition">
+                    View Menu
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-6 bg-secondary">
+
+        <div class="container mx-auto">
+
+            <h2 class="text-5xl text-center text-primary font-bold mb-12">
+                Our Menu
+            </h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Box 1 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Brewed Coffee & Espresso
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Brewed Coffee</li>
+                        <li>Americano</li>
+                        <li>Latte / Cappuccino</li>
+                        <li>Flat White</li>
+                        <li>Mocha</li>
+                    </ul>
+                </div>
+
+                <!-- Box 2 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Specialty & Signature Drinks
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Banana Cue Latte</li>
+                        <li>Buko Pandan Latte</li>
+                        <li>Calamansi Coffee Soda</li>
+                        <li>Spanish Latte</li>
+                    </ul>
+                </div>
+
+                <!-- Box 3 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Cold Brew & Iced Drinks
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Classic Cold Brew</li>
+                        <li>Iced Latte / Iced Mocha</li>
+                        <li>Citrus Cold Brew</li>
+                        <li>Coconut Cold Brew</li>
+                    </ul>
+                </div>
+
+                <!-- Box 4 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Non-Coffee Drinks
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Hot Chocolate / Iced Chocolate</li>
+                        <li>Matcha Latte</li>
+                        <li>Thai Milk Tea</li>
+                        <li>Fruit Teas (Strawberry, Blueberry, Passionfruit)</li>
+                        <li>Milk (Hot/Chilled)</li>
+                    </ul>
+                </div>
+
+                <!-- Box 5 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Refreshers & Sparkling Drinks
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Blueberry Sparkle</li>
+                        <li>Green Apple Fizz</li>
+                        <li>Passion Fruit Soda</li>
+                        <li>Strawberry Sparkle</li>
+                    </ul>
+                </div>
+
+                <!-- Box 6 -->
+                <div class="bg-white rounded-3xl shadow-lg p-6 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold text-primary mb-4">
+                        Food & Pastries
+                    </h3>
+
+                    <ul class="space-y-2 list-disc list-inside">
+                        <li>Sandwiches (Grilled Cheese, Club, Chicken Pesto)</li>
+                        <li>Pasta (Mushroom Cream, Pesto Chicken, Tuna Tomato)</li>
+                        <li>Pastries (Banana Loaf, Cakes, Cookies)</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-20 px-6 bg-white">
+
+        <div class="container mx-auto">
+
+            <h2 class="text-5xl text-center text-primary font-bold mb-12">
+                Customer Reviews
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <div class="bg-secondary rounded-3xl p-6 shadow">
+                    <p class="italic text-lg">
+                        "The coffee is always fresh and the atmosphere feels like home."
+                    </p>
+
+                    <h4 class="mt-4 font-bold">
+                        ★★★★★ Tanisha.
+                    </h4>
+                </div>
+                <div class="bg-secondary rounded-3xl p-6 shadow">
+                    <p class="italic text-lg">
+                        "My favorite place to relax with a latte and pastry."
+                    </p>
+
+                    <h4 class="mt-4 font-bold">
+                        ★★★★★ Shejal.
+                    </h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 bg-secondary">
+
+        <div class="container mx-auto max-w-2xl">
+
+            <h2 class="text-5xl text-center text-primary font-bold mb-10">
+                Contact Us
+            </h2>
+
+            <form class="bg-white p-8 rounded-3xl shadow-lg">
+
+                <label for="name" class="block mb-2 font-semibold">
+                    Name
+                </label>
+
+                <input
+                    id="name"
+                    type="text"
+                    class="w-full border p-3 rounded-xl mb-4 focus:outline-none focus:ring-2 focus:ring-primary">
+
+                <label for="email" class="block mb-2 font-semibold">
+                    Email
+                </label>
+
+                <input
+                    id="email"
+                    type="email"
+                    class="w-full border p-3 rounded-xl mb-4 focus:outline-none focus:ring-2 focus:ring-primary">
+
+                <label for="message" class="block mb-2 font-semibold">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    class="w-full border p-3 rounded-xl mb-6 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+
+                <button
+                    type="submit"
+                    class="w-full bg-primary text-white py-3 rounded-full text-lg hover:opacity-90 transition">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-8">
+
+        <h3 class="text-3xl font-bold mb-2">
+            Heaven's Cloud Cafe
+        </h3>
+
+        <p>
+            Fresh Coffee Every Day ☕
+        </p>
+
+        <p class="mt-4 text-sm">
+            © 2026 Heaven's Cloud Cafe. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
+
